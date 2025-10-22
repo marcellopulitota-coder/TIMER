@@ -1,0 +1,5 @@
+{
+  "name": "TEMPO di VOLO UAS",
+  "description": "An application to manage UAS flight data and track flight times with timed audio alerts. Users can perform CRUD operations on UAS models and their flight durations, select a UAS, and start a countdown timer. The app provides progressive audio cues as time passes and a continuous alert after the flight time is over.",
+  "requestFramePermissions": []
+}
